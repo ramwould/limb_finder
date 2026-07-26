@@ -16,7 +16,7 @@ permissions:
   contents: write
 
 env:
-  ASSET_FILENAME: "helpers.zip"
+  ASSET_FILENAME: "limb_finder.zip"
 
 jobs:
   create-draft-release:
